@@ -1,0 +1,9 @@
+
+tensorflow
+numpy
+matplotlib
+scikit-learn
+streamlit
+tensorflow-datasets
+importlib_resources
+pillow
