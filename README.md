@@ -1,6 +1,14 @@
 
 # Handwritten Character Recognition
 
+
+## Live Demo
+
+🚀 Try the application here:
+
+https://codealphahandwrittencharacterrecognition-wsnsuusa9kgfatzwhqwgk.streamlit.app/
+
+
 ## Project Overview
 This project is a Handwritten Character Recognition System developed using Deep Learning and Convolutional Neural Networks (CNN).
 
